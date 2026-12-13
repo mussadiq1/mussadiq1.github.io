@@ -1,0 +1,1373 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="auto">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Mussadiq Abdul Rahim · Associate Professor of Computer Science, NUTECH</title>
+<meta name="description" content="Dr. Mussadiq Abdul Rahim is an Associate Professor of Computer Science at the National University of Technology (NUTECH), Islamabad, working on applied machine learning, intelligent transportation, financial analytics and secure vehicular systems.">
+<meta name="author" content="Mussadiq Abdul Rahim">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f5f3ee" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0e1013" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Dr. Mussadiq Abdul Rahim · Associate Professor, NUTECH">
+<meta property="og:description" content="Applied machine learning, intelligent transportation, financial analytics and secure vehicular systems.">
+<meta property="og:image" content="assets/img/profile.jpg">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+<link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Mussadiq Abdul Rahim",
+  "honorificPrefix": "Dr.",
+  "jobTitle": "Associate Professor of Computer Science",
+  "email": "mailto:mussadiqabdulrahim@nutech.edu.pk",
+  "sameAs": ["https://www.linkedin.com/in/mussadiq-abdul-r-a9281219"],
+  "image": "assets/img/profile.jpg",
+  "worksFor": { "@type": "CollegeOrUniversity", "name": "National University of Technology (NUTECH)", "address": "Islamabad, Pakistan" },
+  "alumniOf": [
+    { "@type": "CollegeOrUniversity", "name": "Beijing Institute of Technology" },
+    { "@type": "CollegeOrUniversity", "name": "Pakistan Institute of Engineering and Applied Sciences" },
+    { "@type": "CollegeOrUniversity", "name": "COMSATS Institute of Information Technology" }
+  ],
+  "knowsAbout": ["Machine Learning", "Deep Learning", "Intelligent Transportation Systems", "Financial Analytics", "Vehicular Security", "Big Data Analytics"]
+}
+</script>
+
+<script>
+  /* Apply saved theme before paint to avoid a flash */
+  (function () {
+    try { var t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
+  })();
+</script>
+
+<style>
+/* Self-hosted fonts (SIL Open Font License) */
+@font-face { font-family: "Instrument Serif"; font-style: normal; font-weight: 400; font-display: swap; src: url("assets/fonts/instrument-serif-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Instrument Serif"; font-style: italic; font-weight: 400; font-display: swap; src: url("assets/fonts/instrument-serif-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Inter Variable"; font-style: normal; font-weight: 100 900; font-display: swap; src: url("assets/fonts/inter-latin-wght-normal.woff2") format("woff2"); }
+@font-face { font-family: "JetBrains Mono Variable"; font-style: normal; font-weight: 100 800; font-display: swap; src: url("assets/fonts/jetbrains-mono-latin-wght-normal.woff2") format("woff2"); }
+
+/* ==========================================================================
+   Tokens
+   ========================================================================== */
+:root {
+  --font-display: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+  --font-sans: "Inter Variable", "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: "JetBrains Mono Variable", "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+
+  --bg: #f5f3ee;
+  --bg-elev: #fbfaf7;
+  --surface: #ffffff;
+  --ink: #15171b;
+  --ink-2: #3d4149;
+  --ink-3: #6b7079;
+  --line: #e3e0d8;
+  --line-2: #d4d0c5;
+  --accent: #2a49d6;
+  --accent-ink: #ffffff;
+  --accent-soft: #e6eafc;
+  --accent-inv: #8ea2ff;
+  --gold: #a87a12;
+  --gold-soft: #f8efd8;
+  --mint: #0f7a5c;
+  --mint-soft: #ddf2ea;
+
+  --radius-s: 10px;
+  --radius: 18px;
+  --radius-l: 28px;
+  --shadow: 0 1px 2px rgba(20, 22, 26, .04), 0 8px 24px -12px rgba(20, 22, 26, .12);
+  --shadow-lift: 0 2px 4px rgba(20, 22, 26, .05), 0 22px 44px -18px rgba(20, 22, 26, .22);
+
+  --wrap: 1180px;
+  --pad: clamp(20px, 4vw, 40px);
+  --nav-h: 64px;
+}
+
+:root[data-theme="dark"] {
+  --bg: #0e1013;
+  --bg-elev: #14171b;
+  --surface: #171a1f;
+  --ink: #eceae4;
+  --ink-2: #c3c3be;
+  --ink-3: #8c8f96;
+  --line: #262a31;
+  --line-2: #333842;
+  --accent: #8ea2ff;
+  --accent-ink: #0e1013;
+  --accent-soft: #1c2342;
+  --accent-inv: #2a49d6;
+  --gold: #e3b54a;
+  --gold-soft: #2b2312;
+  --mint: #4fd1a5;
+  --mint-soft: #11291f;
+  --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.6);
+  --shadow-lift: 0 2px 4px rgba(0,0,0,.35), 0 22px 44px -18px rgba(0,0,0,.75);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] {
+    --bg: #0e1013;
+    --bg-elev: #14171b;
+    --surface: #171a1f;
+    --ink: #eceae4;
+    --ink-2: #c3c3be;
+    --ink-3: #8c8f96;
+    --line: #262a31;
+    --line-2: #333842;
+    --accent: #8ea2ff;
+    --accent-ink: #0e1013;
+    --accent-soft: #1c2342;
+  --accent-inv: #2a49d6;
+    --gold: #e3b54a;
+    --gold-soft: #2b2312;
+    --mint: #4fd1a5;
+    --mint-soft: #11291f;
+    --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.6);
+    --shadow-lift: 0 2px 4px rgba(0,0,0,.35), 0 22px 44px -18px rgba(0,0,0,.75);
+  }
+}
+
+/* ==========================================================================
+   Base
+   ========================================================================== */
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: calc(var(--nav-h) + 16px); -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  transition: background-color .3s ease, color .3s ease;
+}
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration-color: color-mix(in oklab, currentColor 35%, transparent); text-underline-offset: 3px; }
+a:hover { color: var(--accent); }
+::selection { background: var(--accent); color: var(--accent-ink); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px; }
+
+.wrap { width: 100%; max-width: var(--wrap); margin: 0 auto; padding: 0 var(--pad); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.skip { position: absolute; left: 12px; top: -48px; background: var(--ink); color: var(--bg); padding: 8px 14px; border-radius: 8px; z-index: 100; text-decoration: none; }
+.skip:focus { top: 12px; }
+
+.mono { font-family: var(--font-mono); font-size: 12px; letter-spacing: .04em; text-transform: uppercase; }
+
+/* ==========================================================================
+   Nav
+   ========================================================================== */
+.nav {
+  position: sticky; top: 0; z-index: 50;
+  height: var(--nav-h);
+  background: color-mix(in oklab, var(--bg) 78%, transparent);
+  backdrop-filter: saturate(1.4) blur(14px);
+  -webkit-backdrop-filter: saturate(1.4) blur(14px);
+  border-bottom: 1px solid transparent;
+  transition: border-color .25s ease;
+}
+.nav.scrolled { border-bottom-color: var(--line); }
+.nav .wrap { height: 100%; display: flex; align-items: center; gap: 24px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 600; letter-spacing: -.01em; white-space: nowrap; }
+.brand-mark {
+  width: 32px; height: 32px; border-radius: 9px; display: grid; place-items: center;
+  background: var(--ink); color: var(--bg); font-family: var(--font-display); font-size: 19px; line-height: 1;
+}
+.nav-links { display: flex; gap: 2px; margin-left: auto; list-style: none; padding: 0; margin-block: 0; }
+.nav-links a {
+  display: block; padding: 7px 12px; border-radius: 999px; font-size: 14px; color: var(--ink-2); text-decoration: none;
+  transition: background-color .2s, color .2s;
+}
+.nav-links a:hover { background: var(--line); color: var(--ink); }
+.nav-links a.active { background: var(--ink); color: var(--bg); }
+.icon-btn {
+  width: 38px; height: 38px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface);
+  display: grid; place-items: center; cursor: pointer; color: var(--ink); flex: none;
+  transition: transform .2s, border-color .2s;
+}
+.icon-btn:hover { border-color: var(--ink-3); }
+.icon-btn:active { transform: scale(.94); }
+.icon-btn svg { width: 18px; height: 18px; }
+.theme-toggle .moon { display: none; }
+:root[data-theme="dark"] .theme-toggle .sun { display: none; }
+:root[data-theme="dark"] .theme-toggle .moon { display: block; }
+@media (prefers-color-scheme: dark) {
+  :root[data-theme="auto"] .theme-toggle .sun { display: none; }
+  :root[data-theme="auto"] .theme-toggle .moon { display: block; }
+}
+.menu-btn { display: none; }
+.progress { position: absolute; left: 0; bottom: -1px; height: 2px; width: 0; background: var(--accent); transition: width .1s linear; }
+
+@media (max-width: 960px) {
+  .menu-btn { display: grid; }
+  .theme-toggle { margin-left: auto; }
+  .nav-links {
+    position: fixed; inset: var(--nav-h) 0 auto 0; flex-direction: column; gap: 4px; padding: 14px var(--pad) 22px;
+    background: var(--bg); border-bottom: 1px solid var(--line);
+    transform: translateY(-8px); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s;
+  }
+  .nav-links.open { transform: none; opacity: 1; pointer-events: auto; }
+  .nav-links a { padding: 12px 14px; font-size: 16px; border-radius: 12px; }
+}
+
+/* ==========================================================================
+   Hero
+   ========================================================================== */
+.hero { padding: clamp(40px, 7vw, 88px) 0 clamp(36px, 5vw, 64px); position: relative; }
+.hero-grid { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.eyebrow { display: inline-flex; align-items: center; gap: 10px; color: var(--ink-3); }
+.eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--mint); box-shadow: 0 0 0 4px var(--mint-soft); }
+.hero h1 {
+  font-family: var(--font-display); font-weight: 400; letter-spacing: -.02em;
+  font-size: clamp(44px, 7.4vw, 92px); line-height: .98; margin: 18px 0 18px;
+}
+.hero h1 em { font-style: italic; color: var(--accent); }
+.hero .role { font-size: clamp(17px, 1.6vw, 20px); color: var(--ink-2); margin: 0 0 22px; max-width: 40ch; }
+.hero .role strong { color: var(--ink); font-weight: 600; }
+.hero .lede { color: var(--ink-2); max-width: 60ch; margin: 0 0 30px; }
+.cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+.btn {
+  display: inline-flex; align-items: center; gap: 9px; padding: 11px 18px; border-radius: 999px;
+  font-size: 14.5px; font-weight: 550; text-decoration: none; border: 1px solid var(--line-2); background: var(--surface); color: var(--ink);
+  transition: transform .2s, box-shadow .2s, border-color .2s, background-color .2s; cursor: pointer; font-family: inherit;
+}
+.btn svg { width: 16px; height: 16px; flex: none; }
+.btn:hover { transform: translateY(-1px); box-shadow: var(--shadow); color: var(--ink); border-color: var(--ink-3); }
+.btn.primary { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.btn.primary:hover { color: var(--bg); }
+
+/* Photo slot */
+.portrait {
+  position: relative; aspect-ratio: 4 / 5; width: 100%; max-width: 420px; justify-self: end;
+  border-radius: var(--radius-l); overflow: hidden; background: var(--surface);
+  border: 1px solid var(--line); box-shadow: var(--shadow-lift);
+}
+.portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; position: relative; z-index: 1; }
+.portrait .placeholder {
+  position: absolute; inset: 0; display: grid; place-items: center; text-align: center;
+  background:
+    radial-gradient(120% 80% at 20% 0%, var(--accent-soft), transparent 60%),
+    radial-gradient(90% 70% at 100% 100%, var(--mint-soft), transparent 60%),
+    var(--bg-elev);
+}
+.portrait .placeholder span { font-family: var(--font-display); font-size: clamp(64px, 9vw, 112px); color: var(--ink); opacity: .85; line-height: 1; }
+.portrait .placeholder small { display: block; margin-top: 10px; color: var(--ink-3); }
+.portrait-badge {
+  position: absolute; z-index: 2; left: 14px; right: 14px; bottom: 14px;
+  display: flex; align-items: center; gap: 10px; padding: 10px 14px; border-radius: 14px;
+  background: color-mix(in oklab, var(--surface) 82%, transparent); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border: 1px solid color-mix(in oklab, var(--line) 70%, transparent); font-size: 13px; color: var(--ink-2);
+}
+.portrait-badge b { color: var(--ink); font-weight: 600; }
+.portrait-badge svg { width: 18px; height: 18px; color: var(--accent); flex: none; }
+
+@media (max-width: 860px) {
+  .hero-grid { grid-template-columns: 1fr; }
+  .portrait { justify-self: start; max-width: 340px; order: -1; }
+}
+
+/* ==========================================================================
+   Sections
+   ========================================================================== */
+section { padding: clamp(56px, 8vw, 104px) 0; }
+section + section { border-top: 1px solid var(--line); }
+.sec-head { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 32px; margin-bottom: clamp(28px, 4vw, 48px); align-items: end; }
+.sec-head .num { color: var(--ink-3); }
+.sec-head h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(36px, 5vw, 60px); line-height: 1; letter-spacing: -.02em; margin: 0; }
+.sec-head h2 em { font-style: italic; color: var(--accent); }
+.sec-head p { margin: 12px 0 0; color: var(--ink-2); max-width: 62ch; }
+@media (max-width: 760px) { .sec-head { grid-template-columns: 1fr; gap: 10px; } }
+
+.card {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
+}
+.card.hover:hover { transform: translateY(-3px); box-shadow: var(--shadow-lift); border-color: var(--line-2); }
+
+/* Stats bento */
+.bento { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; }
+.stat { padding: 20px 22px; display: flex; flex-direction: column; justify-content: space-between; min-height: 132px; }
+.stat .val { font-family: var(--font-display); font-size: clamp(40px, 4.4vw, 56px); line-height: 1; letter-spacing: -.02em; }
+.stat .val sup { font-size: .45em; vertical-align: top; position: relative; top: .25em; margin-left: 2px; color: var(--ink-3); }
+.stat .lbl { color: var(--ink-2); font-size: 14px; line-height: 1.35; margin-top: 12px; }
+.stat.wide { grid-column: span 2; }
+.stat.accent { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.stat.accent .lbl { color: color-mix(in oklab, var(--bg) 75%, transparent); }
+.stat.gold { background: var(--gold-soft); border-color: color-mix(in oklab, var(--gold) 30%, transparent); }
+.stat.gold .val { color: var(--gold); }
+@media (max-width: 960px) { .bento { grid-template-columns: repeat(2, 1fr); } .stat.wide { grid-column: span 2; } }
+
+/* About */
+.about-grid { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 28px; }
+.prose p { margin: 0 0 1.1em; color: var(--ink-2); font-size: 17px; }
+.facts { padding: 8px 22px; }
+.facts dl { margin: 0; }
+.facts div { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px dashed var(--line); }
+.facts div:last-child { border-bottom: 0; }
+.facts dt { color: var(--ink-3); }
+.facts dd { margin: 0; font-size: 14.5px; }
+@media (max-width: 860px) { .about-grid { grid-template-columns: 1fr; } }
+
+/* Research */
+.research-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; }
+.topic { padding: 24px; display: flex; flex-direction: column; gap: 12px; }
+.topic .ico { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--accent-soft); color: var(--accent); }
+.topic .ico svg { width: 22px; height: 22px; }
+.topic h3 { margin: 4px 0 0; font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+.topic p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+.tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 6px; }
+.tag { font-size: 12px; padding: 4px 9px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); color: var(--ink-2); white-space: nowrap; }
+@media (max-width: 960px) { .research-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 620px) { .research-grid { grid-template-columns: 1fr; } }
+
+/* Highlights */
+.highlights { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 36px; }
+.hl { padding: 20px; }
+.hl time { color: var(--ink-3); }
+.hl p { margin: 8px 0 0; font-size: 14.5px; color: var(--ink-2); }
+.hl p b { color: var(--ink); font-weight: 600; }
+@media (max-width: 960px) { .highlights { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 560px) { .highlights { grid-template-columns: 1fr; } }
+
+/* Publications */
+.pub-tools { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 22px; }
+.chips { display: flex; gap: 6px; flex-wrap: wrap; }
+.chip {
+  padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface); color: var(--ink-2);
+  font: 500 13.5px var(--font-sans); cursor: pointer; transition: all .2s;
+}
+.chip:hover { color: var(--ink); border-color: var(--ink-3); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.chip .count { opacity: .6; margin-left: 4px; font-variant-numeric: tabular-nums; }
+.search { position: relative; margin-left: auto; flex: 1 1 240px; max-width: 340px; }
+.search input {
+  width: 100%; padding: 10px 14px 10px 38px; border-radius: 999px; border: 1px solid var(--line-2); background: var(--surface); color: var(--ink);
+  font: 14px var(--font-sans);
+}
+.search input::placeholder { color: var(--ink-3); }
+.search svg { position: absolute; left: 13px; top: 50%; transform: translateY(-50%); width: 16px; height: 16px; color: var(--ink-3); }
+.pub-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.pub {
+  display: grid; grid-template-columns: 76px minmax(0, 1fr) auto; gap: 20px; padding: 20px 4px; border-bottom: 1px solid var(--line);
+  transition: background-color .2s;
+}
+.pub:hover { background: color-mix(in oklab, var(--surface) 70%, transparent); }
+.pub .yr { font-family: var(--font-mono); font-size: 13px; color: var(--ink-3); padding-top: 3px; }
+.pub h3 { margin: 0 0 6px; font-size: 16.5px; font-weight: 600; line-height: 1.4; letter-spacing: -.005em; }
+.pub h3 a { text-decoration: none; }
+.pub h3 a:hover { text-decoration: underline; }
+.pub .authors { margin: 0; font-size: 14px; color: var(--ink-3); }
+.pub .authors b { color: var(--ink); font-weight: 600; }
+.pub .venue { margin: 3px 0 0; font-size: 14px; color: var(--ink-2); }
+.pub .venue i { font-style: italic; }
+.pub .meta { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.badge { font-family: var(--font-mono); font-size: 11px; letter-spacing: .03em; padding: 4px 8px; border-radius: 6px; white-space: nowrap; border: 1px solid var(--line); color: var(--ink-2); background: var(--bg); }
+.badge.if { background: var(--accent-soft); color: var(--accent); border-color: transparent; }
+.badge.top { background: var(--gold-soft); color: var(--gold); border-color: transparent; }
+.doi { font-size: 12.5px; color: var(--ink-3); text-decoration: none; display: inline-flex; align-items: center; gap: 4px; }
+.doi:hover { color: var(--accent); }
+.doi svg { width: 12px; height: 12px; }
+.pub[hidden] { display: none; }
+.empty { padding: 28px 4px; color: var(--ink-3); display: none; }
+@media (max-width: 720px) {
+  .pub { grid-template-columns: 1fr; gap: 6px; }
+  .pub .meta { flex-direction: row; align-items: center; flex-wrap: wrap; }
+  .search { max-width: none; margin-left: 0; }
+}
+
+/* Supervision */
+.tabs { display: inline-flex; padding: 4px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); margin-bottom: 26px; flex-wrap: wrap; gap: 2px; }
+.tab { padding: 9px 16px; border-radius: 999px; border: 0; background: transparent; color: var(--ink-2); font: 550 14px var(--font-sans); cursor: pointer; transition: all .2s; }
+.tab[aria-selected="true"] { background: var(--ink); color: var(--bg); }
+.tab .count { opacity: .6; margin-left: 4px; }
+.panel[hidden] { display: none; }
+.proj-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.proj { padding: 22px 22px 20px; display: flex; flex-direction: column; gap: 12px; position: relative; overflow: hidden; }
+.proj-top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pill { font-size: 12px; padding: 4px 10px; border-radius: 999px; font-weight: 550; display: inline-flex; align-items: center; gap: 6px; }
+.pill.ms { background: var(--accent-soft); color: var(--accent); }
+.pill.fy { background: var(--mint-soft); color: var(--mint); }
+.pill.ic { background: var(--bg); color: var(--ink-2); border: 1px solid var(--line); }
+.pill.gold { background: var(--gold-soft); color: var(--gold); }
+.pill.live { background: var(--bg); color: var(--ink-2); border: 1px solid var(--line); }
+.pill.live::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--mint); animation: pulse 2s infinite; }
+.pill svg { width: 13px; height: 13px; }
+@keyframes pulse { 50% { opacity: .35; } }
+.proj h3 { margin: 0; font-size: 18px; font-weight: 600; line-height: 1.35; letter-spacing: -.01em; }
+.proj .sub { margin: -4px 0 0; color: var(--ink-3); font-size: 14px; }
+.team { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+.member { display: inline-flex; align-items: center; gap: 7px; padding: 4px 10px 4px 4px; border-radius: 999px; background: var(--bg); border: 1px solid var(--line); font-size: 13px; color: var(--ink-2); }
+.member .av { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 10px; font-weight: 650; background: var(--ink); color: var(--bg); letter-spacing: .02em; }
+.proj.medal { border-color: color-mix(in oklab, var(--gold) 40%, var(--line)); background: linear-gradient(180deg, color-mix(in oklab, var(--gold-soft) 55%, var(--surface)), var(--surface) 60%); }
+.scholar { display: flex; align-items: center; gap: 12px; margin-top: auto; }
+.scholar .av { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; font-size: 13px; font-weight: 650; background: var(--ink); color: var(--bg); flex: none; }
+.scholar b { display: block; font-weight: 600; font-size: 14.5px; }
+.scholar span { color: var(--ink-3); font-size: 13px; }
+.phd-note { margin-top: 18px; padding: 16px 20px; display: flex; align-items: center; gap: 12px; color: var(--ink-2); font-size: 14.5px; }
+.phd-note svg { width: 20px; height: 20px; color: var(--accent); flex: none; }
+@media (max-width: 760px) { .proj-grid { grid-template-columns: 1fr; } }
+
+/* Teaching */
+.teach-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.teach-col { padding: 24px; }
+.teach-col h3 { margin: 0 0 4px; font-size: 18px; font-weight: 600; }
+.teach-col > p { margin: 0 0 14px; color: var(--ink-3); font-size: 14px; }
+.course { display: grid; grid-template-columns: 1fr auto; gap: 12px; align-items: baseline; padding: 12px 0; border-top: 1px dashed var(--line); }
+.course b { font-weight: 550; font-size: 15px; }
+.course code { font-family: var(--font-mono); font-size: 12px; color: var(--ink-3); margin-right: 8px; }
+.course span { font-size: 12.5px; color: var(--ink-3); white-space: nowrap; text-align: right; }
+@media (max-width: 560px) { .course { grid-template-columns: 1fr; gap: 2px; } .course span { text-align: left; } }
+.pedagogy { margin-top: 14px; padding: 18px 22px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.pedagogy .mono { color: var(--ink-3); margin-right: 6px; }
+@media (max-width: 860px) { .teach-grid { grid-template-columns: 1fr; } }
+
+/* Experience / timeline */
+.xp-grid { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 28px; }
+.timeline { list-style: none; margin: 0; padding: 0; position: relative; }
+.timeline::before { content: ""; position: absolute; left: 7px; top: 8px; bottom: 8px; width: 1px; background: var(--line-2); }
+.timeline li { position: relative; padding: 0 0 30px 36px; }
+.timeline li:last-child { padding-bottom: 0; }
+.timeline li::before {
+  content: ""; position: absolute; left: 0; top: 6px; width: 15px; height: 15px; border-radius: 50%;
+  background: var(--bg); border: 2px solid var(--ink-3);
+}
+.timeline li.now::before { border-color: var(--accent); background: var(--accent); box-shadow: 0 0 0 5px var(--accent-soft); }
+.timeline .when { color: var(--ink-3); }
+.timeline h3 { margin: 4px 0 2px; font-size: 18px; font-weight: 600; letter-spacing: -.01em; }
+.timeline .org { margin: 0 0 8px; color: var(--ink-2); font-size: 15px; }
+.timeline .org .flag { font-size: 13px; color: var(--ink-3); }
+.timeline p.desc { margin: 0; color: var(--ink-2); font-size: 14.5px; max-width: 62ch; }
+.side-stack { display: flex; flex-direction: column; gap: 14px; }
+.edu { padding: 22px; }
+.edu h3 { margin: 0 0 14px; font-size: 13px; }
+.edu-item { padding: 14px 0; border-top: 1px dashed var(--line); }
+.edu-item:first-of-type { border-top: 0; padding-top: 0; }
+.edu-item b { display: block; font-size: 15.5px; font-weight: 600; }
+.edu-item span { display: block; color: var(--ink-2); font-size: 14px; }
+.edu-item small { display: block; color: var(--ink-3); font-size: 13px; margin-top: 4px; }
+.edu-item .award { display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; font-size: 12px; padding: 3px 9px; border-radius: 999px; background: var(--gold-soft); color: var(--gold); }
+.service { padding: 22px; }
+.service h3 { margin: 0 0 14px; font-size: 13px; }
+.service ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.service li { display: grid; grid-template-columns: 18px 1fr; gap: 10px; font-size: 14.5px; color: var(--ink-2); }
+.service li svg { width: 16px; height: 16px; color: var(--mint); margin-top: 3px; }
+.industry { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--line); }
+.industry .mono { color: var(--ink-3); }
+.industry-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 14px; }
+.industry-row .card { padding: 16px 18px; }
+.industry-row b { display: block; font-size: 15px; font-weight: 600; }
+.industry-row span { display: block; color: var(--ink-3); font-size: 13.5px; }
+@media (max-width: 960px) { .xp-grid { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .industry-row { grid-template-columns: 1fr; } }
+
+/* Contact */
+.contact { padding: clamp(28px, 5vw, 56px); border-radius: var(--radius-l); background: var(--ink); color: var(--bg); position: relative; overflow: hidden; border: 0; }
+.contact::before {
+  content: ""; position: absolute; inset: auto -10% -60% auto; width: 60%; aspect-ratio: 1; border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in oklab, var(--accent) 55%, transparent), transparent 65%); opacity: .55; pointer-events: none;
+}
+.contact-grid { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 32px; position: relative; }
+.contact h2 { font-family: var(--font-display); font-weight: 400; font-size: clamp(36px, 5vw, 64px); line-height: 1; margin: 12px 0 16px; letter-spacing: -.02em; }
+.contact h2 em { font-style: italic; color: var(--accent-inv); }
+
+.contact p { color: color-mix(in oklab, var(--bg) 72%, transparent); margin: 0 0 22px; max-width: 52ch; }
+.contact .mono { color: color-mix(in oklab, var(--bg) 60%, transparent); }
+.contact .btn { background: var(--bg); color: var(--ink); border-color: var(--bg); }
+.contact .btn.ghost { background: transparent; color: var(--bg); border-color: color-mix(in oklab, var(--bg) 30%, transparent); }
+.contact-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; align-self: end; }
+.contact-list li { display: grid; grid-template-columns: 22px 1fr; gap: 12px; padding: 14px 0; border-bottom: 1px solid color-mix(in oklab, var(--bg) 14%, transparent); font-size: 15px; }
+.contact-list li:last-child { border-bottom: 0; }
+.contact-list svg { width: 18px; height: 18px; opacity: .7; margin-top: 2px; }
+.contact-list a { text-decoration: none; }
+.contact-list a:hover { color: var(--bg); text-decoration: underline; }
+.contact-list small { display: block; color: color-mix(in oklab, var(--bg) 55%, transparent); font-size: 12.5px; }
+@media (max-width: 860px) { .contact-grid { grid-template-columns: 1fr; } }
+
+footer { padding: 36px 0 48px; color: var(--ink-3); font-size: 13.5px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; align-items: center; }
+footer a { text-decoration: none; }
+
+.to-top {
+  position: fixed; right: 20px; bottom: 20px; z-index: 40; opacity: 0; pointer-events: none; transform: translateY(8px);
+  transition: opacity .25s, transform .25s; box-shadow: var(--shadow);
+}
+.to-top.show { opacity: 1; pointer-events: auto; transform: none; }
+
+.toast {
+  position: fixed; left: 50%; bottom: 24px; transform: translate(-50%, 16px); opacity: 0; pointer-events: none; z-index: 60;
+  background: var(--ink); color: var(--bg); padding: 10px 16px; border-radius: 999px; font-size: 14px; transition: all .25s;
+}
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* Reveal on scroll */
+.reveal { opacity: 0; transform: translateY(14px); transition: opacity .7s cubic-bezier(.2,.7,.2,1), transform .7s cubic-bezier(.2,.7,.2,1); }
+.reveal.in { opacity: 1; transform: none; }
+.no-js .reveal { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .reveal { opacity: 1; transform: none; transition: none; }
+  * { animation: none !important; }
+}
+
+@media print {
+  .nav, .to-top, .cta-row, .pub-tools, .tabs, .theme-toggle { display: none !important; }
+  .panel[hidden] { display: block !important; }
+  body { background: #fff; color: #000; }
+  section { padding: 24px 0; }
+}
+</style>
+</head>
+
+<body class="no-js">
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- =====================================================================
+     NAVIGATION
+     ===================================================================== -->
+<header class="nav" id="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Home">
+      <span class="brand-mark" aria-hidden="true">R</span>
+      <span>M. A. Rahim</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#publications">Publications</a></li>
+      <li><a href="#supervision">Supervision</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+    </button>
+    <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main id="main">
+
+<!-- =====================================================================
+     HERO
+     ===================================================================== -->
+<div class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow mono"><span class="dot"></span>Associate Professor · NUTECH Islamabad</span>
+      <h1>Dr. Mussadiq<br><em>Abdul Rahim</em></h1>
+      <p class="role">Associate Professor of <strong>Computer Science</strong> at the National University of Technology (NUTECH), Islamabad.</p>
+      <p class="lede">I build machine-learning systems that learn from real-world signals, such as driving behaviour, market data and power-grid records, and I teach the algorithms, data systems and AI that sit underneath them. Ph.D., Beijing Institute of Technology. Former Postdoctoral Fellow, KFUPM.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="mailto:mussadiqabdulrahim@nutech.edu.pk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          Get in touch
+        </a>
+        <a class="btn" href="#publications">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6"/></svg>
+          Publications
+        </a>
+        <a class="btn" href="https://www.linkedin.com/in/mussadiq-abdul-r-a9281219" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9V21H9z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+
+    <!-- PHOTO SLOT: place a portrait at assets/img/profile.jpg (4:5 ratio, ~900×1125 px).
+         Until then, the monogram placeholder below is shown automatically. -->
+    <figure class="portrait reveal" style="margin:0">
+      <div class="placeholder" aria-hidden="true"><div><span>MAR</span></div></div>
+      <img src="assets/img/profile.jpg" alt="Portrait of Dr. Mussadiq Abdul Rahim" width="900" height="1125" loading="eager" onerror="this.remove()">
+      <figcaption class="portrait-badge">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+        <span><b>Ph.D., BIT Beijing</b> · Postdoc, KFUPM</span>
+      </figcaption>
+    </figure>
+  </div>
+
+  <div class="wrap" style="margin-top: clamp(36px, 5vw, 64px)">
+    <div class="bento">
+      <div class="card stat accent wide reveal"><div class="val">116.4</div><div class="lbl">Cumulative impact factor across 15 international journal articles</div></div>
+      <div class="card stat reveal"><div class="val">20</div><div class="lbl">Journal &amp; conference papers</div></div>
+      <div class="card stat gold reveal"><div class="val">2</div><div class="lbl">Gold-medal MS theses supervised</div></div>
+      <div class="card stat reveal"><div class="val">6</div><div class="lbl">MS theses supervised</div></div>
+      <div class="card stat reveal"><div class="val">5</div><div class="lbl">Ph.D. scholars under supervision</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- =====================================================================
+     ABOUT
+     ===================================================================== -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num mono">01 / About</span>
+      <div><h2>Teaching computing, <em>researching</em> intelligent systems</h2></div>
+    </div>
+    <div class="about-grid">
+      <div class="prose reveal">
+        <p>Dr. Mussadiq Abdul Rahim is an Associate Professor of Computer Science at the National University of Technology (NUTECH), Islamabad. He earned his Ph.D. in Computer Science &amp; Technology from the Beijing Institute of Technology on a full Chinese Government Scholarship, and was a Postdoctoral Research Fellow at King Fahd University of Petroleum and Minerals (KFUPM), Saudi Arabia, where he taught Introduction to AI and researched AI-based e-learning.</p>
+        <p>His research applies machine learning and deep learning to real-world signals: identifying drivers from vehicle data, detecting turns from GPS traces, classifying customers by purchase behaviour, testing technical-analysis trading strategies, and studying weather-driven power outages. With collaborators he has also worked on privacy and trust in vehicular networks, including a survey of vehicular public-key infrastructure in <i>IEEE Communications Surveys &amp; Tutorials</i>.</p>
+        <p>He teaches across the curriculum, from Data Structures and Database Systems to graduate courses in Deep Learning &amp; Generative Models, Big Data Analytics and Advanced Analysis of Algorithms. He supervises MS and Ph.D. research and undergraduate capstone teams, and contributes to NCEAC program accreditation, curriculum design and Board of Studies work.</p>
+      </div>
+      <aside class="card facts reveal" aria-label="At a glance">
+        <dl>
+          <div><dt class="mono">Position</dt><dd>Associate Professor, Computer Science</dd></div>
+          <div><dt class="mono">University</dt><dd>National University of Technology (NUTECH), Islamabad</dd></div>
+          <div><dt class="mono">Ph.D.</dt><dd>Beijing Institute of Technology, China (2020)</dd></div>
+          <div><dt class="mono">Postdoc</dt><dd>KFUPM, Dhahran, Saudi Arabia (2023–24)</dd></div>
+          <div><dt class="mono">Focus</dt><dd>Applied ML · Intelligent Transportation · Financial Analytics</dd></div>
+        </dl>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     RESEARCH
+     ===================================================================== -->
+<section id="research">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num mono">02 / Research</span>
+      <div>
+        <h2>Research <em>themes</em></h2>
+        <p>Machine learning applied where the data is messy, the signal is weak, and the decision matters.</p>
+      </div>
+    </div>
+
+    <div class="research-grid">
+      <article class="card hover topic reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14l-1.5-5.5A2 2 0 0 0 15.6 10H8.4a2 2 0 0 0-1.9 1.5L5 17z"/><circle cx="7.5" cy="17.5" r="1.5"/><circle cx="16.5" cy="17.5" r="1.5"/><path d="M8 10 9.5 6h5L16 10"/></svg></div>
+        <h3>Intelligent Transportation &amp; Driver Analytics</h3>
+        <p>Identifying who is driving, spotting impostors and detecting vehicle manoeuvres from non-intrusive sensor and GPS-only data.</p>
+        <div class="tags"><span class="tag">Driver ID</span><span class="tag">Spatio-temporal DL</span><span class="tag">IEEE TVT</span></div>
+      </article>
+      <article class="card hover topic reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18"/><path d="m4 15 5-5 4 3 7-7"/><path d="M16 6h4v4"/></svg></div>
+        <h3>Financial &amp; Business Intelligence</h3>
+        <p>Unsupervised learning for intraday trading, macro-financial stress surveillance and customer segmentation from repurchase behaviour.</p>
+        <div class="tags"><span class="tag">Unsupervised ML</span><span class="tag">RFM</span><span class="tag">Systemic risk</span></div>
+      </article>
+      <article class="card hover topic reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></div>
+        <h3>AI for Energy &amp; Resilience</h3>
+        <p>Deep learning on long-horizon weather and outage records to understand blackouts and strengthen power-grid resilience, and to optimise renewable resources.</p>
+        <div class="tags"><span class="tag">Deep learning</span><span class="tag">Smart grid</span><span class="tag">Climate</span></div>
+      </article>
+      <article class="card hover topic reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3z"/><path d="m9 12 2 2 4-4"/></svg></div>
+        <h3>Security &amp; Privacy in Connected Systems</h3>
+        <p>Credential management, PKI and privacy-preserving identity for vehicular networks; TLS certificate transparency; AI for security operations.</p>
+        <div class="tags"><span class="tag">VPKI</span><span class="tag">TLS</span><span class="tag">Cognitive SOCs</span></div>
+      </article>
+      <article class="card hover topic reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 14v7M14 17.5h7"/></svg></div>
+        <h3>Computer Vision &amp; Medical Imaging</h3>
+        <p>Deep models for detection in complex scenes, 3D medical image segmentation and occlusion-aware person re-identification.</p>
+        <div class="tags"><span class="tag">Segmentation</span><span class="tag">Re-ID</span><span class="tag">Hybrid DL</span></div>
+      </article>
+      <article class="card hover topic reveal">
+        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a4 4 0 0 0-4 4v1a4 4 0 0 0-3 6.5A4 4 0 0 0 9 21h1V3"/><path d="M12 3a4 4 0 0 1 4 4v1a4 4 0 0 1 3 6.5A4 4 0 0 1 15 21h-1"/></svg></div>
+        <h3>Human-Centred &amp; Educational AI</h3>
+        <p>Human-AI teaming for fraud alerts, prompt-engineered course planning, and adaptive AI-based e-learning systems.</p>
+        <div class="tags"><span class="tag">LLMs</span><span class="tag">Human-AI teaming</span><span class="tag">EdTech</span></div>
+      </article>
+    </div>
+
+    <div class="highlights">
+      <div class="card hl reveal"><time class="mono">2026</time><p>New paper in <b>SN Business &amp; Economics</b> on unsupervised surveillance of macro-financial stress.</p></div>
+      <div class="card hl reveal"><time class="mono">2025</time><p>Joined NUTECH, Islamabad as <b>Associate Professor</b>.</p></div>
+      <div class="card hl reveal"><time class="mono">Recent</time><p>Two supervised MS theses awarded <b>Gold Medals</b> (MS AI and MS CS).</p></div>
+      <div class="card hl reveal"><time class="mono">2025</time><p>Long-term study of technical-analysis trading published in <b>Applied Intelligence</b>.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     PUBLICATIONS
+     ===================================================================== -->
+<section id="publications">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num mono">03 / Publications</span>
+      <div>
+        <h2>Selected <em>publications</em></h2>
+        <p>Journal and conference papers. Impact factors are the journal's Clarivate JIF as listed in the CV.</p>
+      </div>
+    </div>
+
+    <div class="pub-tools reveal">
+      <div class="chips" role="group" aria-label="Filter publications">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">All<span class="count" data-count="all"></span></button>
+        <button class="chip" type="button" data-filter="journal" aria-pressed="false">Journals<span class="count" data-count="journal"></span></button>
+        <button class="chip" type="button" data-filter="conference" aria-pressed="false">Conferences<span class="count" data-count="conference"></span></button>
+        <button class="chip" type="button" data-filter="first" aria-pressed="false">First / sole author<span class="count" data-count="first"></span></button>
+      </div>
+      <label class="search">
+        <span class="sr-only">Search publications</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="pubSearch" type="search" placeholder="Search title, venue, keyword…" autocomplete="off">
+      </label>
+    </div>
+
+    <ol class="pub-list" id="pubList" reversed>
+      <!-- Journal articles -->
+      <li class="pub" data-type="journal" data-first="1">
+        <span class="yr">2026</span>
+        <div>
+          <h3><a href="https://doi.org/10.1007/s43546-026-01584-w" target="_blank" rel="noopener">Monitoring macro-financial fragility: an unsupervised machine learning framework for systemic stress surveillance</a></h3>
+          <p class="authors"><b>M. A. Rahim</b> et al.</p>
+          <p class="venue"><i>SN Business &amp; Economics</i>, 6(12), 560</p>
+        </div>
+        <div class="meta"><span class="badge">Scopus</span><a class="doi" href="https://doi.org/10.1007/s43546-026-01584-w" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal" data-first="1">
+        <span class="yr">2025</span>
+        <div>
+          <h3><a href="https://doi.org/10.1007/s10489-024-05903-2" target="_blank" rel="noopener">Technical analysis-based unsupervised intraday trading DJIA index stocks: Is it profitable in the long term?</a></h3>
+          <p class="authors"><b>M. A. Rahim</b> et al.</p>
+          <p class="venue"><i>Applied Intelligence</i>, 55(2), 1–12</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 4.0</span><a class="doi" href="https://doi.org/10.1007/s10489-024-05903-2" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal">
+        <span class="yr">2025</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/OJCS.2025.3536800" target="_blank" rel="noopener">The rise of cognitive SOCs: A systematic literature review on AI approaches</a></h3>
+          <p class="authors">F. Binbeshr, M. Imam, M. Ghaleb, M. Hamdan, <b>M. A. Rahim</b>, M. Hammoudeh</p>
+          <p class="venue"><i>IEEE Open Journal of the Computer Society</i></p>
+        </div>
+        <div class="meta"><span class="badge if">IF 6.0</span><a class="doi" href="https://doi.org/10.1109/OJCS.2025.3536800" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal" data-first="1">
+        <span class="yr">2024</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/ACCESS.2024.3395669" target="_blank" rel="noopener">Unveiling weather-induced blackouts: A ten-year analysis with deep learning-driven power resilience enhancement</a></h3>
+          <p class="authors"><b>M. A. Rahim</b></p>
+          <p class="venue"><i>IEEE Access</i></p>
+        </div>
+        <div class="meta"><span class="badge if">IF 4.2</span><a class="doi" href="https://doi.org/10.1109/ACCESS.2024.3395669" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal">
+        <span class="yr">2024</span>
+        <div>
+          <h3><a href="https://doi.org/10.32604/cmc.2024.046305" target="_blank" rel="noopener">Secure transmission of compressed medical image sequences on communication networks using motion vector watermarking</a></h3>
+          <p class="authors">R. Ullah, M. H. b. Hasan, S. D. Khan, <b>M. A. Rahim</b></p>
+          <p class="venue"><i>Computers, Materials &amp; Continua</i>, 78(3)</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 2.4</span><a class="doi" href="https://doi.org/10.32604/cmc.2024.046305" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal" data-first="1">
+        <span class="yr">2023</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/ACCESS.2023.3239315" target="_blank" rel="noopener">A novel spatio-temporal deep learning vehicle turns detection scheme using GPS-only data</a></h3>
+          <p class="authors"><b>M. A. Rahim</b> et al.</p>
+          <p class="venue"><i>IEEE Access</i>, 11, 8727–8733</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 4.2</span><a class="doi" href="https://doi.org/10.1109/ACCESS.2023.3239315" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal">
+        <span class="yr">2023</span>
+        <div>
+          <h3><a href="https://doi.org/10.3390/electronics12214496" target="_blank" rel="noopener">Energy-aware MPTCP scheduling in heterogeneous wireless networks using multi-agent deep reinforcement learning techniques</a></h3>
+          <p class="authors">Z. A. Arain, X. Qiu, C. Xu, M. Wang, <b>M. A. Rahim</b></p>
+          <p class="venue"><i>Electronics</i>, 12(21), 4496</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 2.9</span><a class="doi" href="https://doi.org/10.3390/electronics12214496" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal">
+        <span class="yr">2022</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/COMST.2022.3178081" target="_blank" rel="noopener">Survey on issues and recent advances in vehicular public-key infrastructure (VPKI)</a></h3>
+          <p class="authors">S. Khan, F. Luo, Z. Zhang, <b>M. A. Rahim</b>, M. Ahmad, K. Wu</p>
+          <p class="venue"><i>IEEE Communications Surveys &amp; Tutorials</i>, 24(3), 1574–1601</p>
+        </div>
+        <div class="meta"><span class="badge top">IF 50.6</span><a class="doi" href="https://doi.org/10.1109/COMST.2022.3178081" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal">
+        <span class="yr">2022</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/TVT.2022.3190908" target="_blank" rel="noopener">A privacy-preserving and transparent identity management scheme for vehicular social networking</a></h3>
+          <p class="authors">S. Khan, F. Luo, Z. Zhang, <b>M. A. Rahim</b>, S. Khan, S. F. Qadri, K. Wu</p>
+          <p class="venue"><i>IEEE Transactions on Vehicular Technology</i>, 71(11), 11555–11570</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 6.1</span><a class="doi" href="https://doi.org/10.1109/TVT.2022.3190908" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal" data-first="1">
+        <span class="yr">2021</span>
+        <div>
+          <h3><a href="https://doi.org/10.1016/j.jretconser.2021.102566" target="_blank" rel="noopener">RFM-based repurchase behavior for customer classification and segmentation</a></h3>
+          <p class="authors"><b>M. A. Rahim</b> et al.</p>
+          <p class="venue"><i>Journal of Retailing and Consumer Services</i>, 61, 102566</p>
+        </div>
+        <div class="meta"><span class="badge top">IF 13.7</span><a class="doi" href="https://doi.org/10.1016/j.jretconser.2021.102566" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal" data-first="1">
+        <span class="yr">2020</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/JSEN.2020.2976539" target="_blank" rel="noopener">Who is driving? Event-driven driver identification and impostor detection through support vector machine</a></h3>
+          <p class="authors"><b>M. A. Rahim</b> et al.</p>
+          <p class="venue"><i>IEEE Sensors Journal</i>, 20(12), 6552–6559</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 4.5</span><a class="doi" href="https://doi.org/10.1109/JSEN.2020.2976539" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal">
+        <span class="yr">2020</span>
+        <div>
+          <h3><a href="https://doi.org/10.1016/j.vehcom.2020.100279" target="_blank" rel="noopener">Accountable credential management system for vehicular communication</a></h3>
+          <p class="authors">S. Khan, L. Zhu, X. Yu, Z. Zhang, <b>M. A. Rahim</b>, M. Khan, X. Du, M. Guizani</p>
+          <p class="venue"><i>Vehicular Communications</i>, 25, 100279</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 5.7</span><a class="doi" href="https://doi.org/10.1016/j.vehcom.2020.100279" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal">
+        <span class="yr">2020</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/ACCESS.2020.2996997" target="_blank" rel="noopener">Attack-resilient TLS certificate transparency</a></h3>
+          <p class="authors">S. Khan, L. Zhu, Z. Zhang, <b>M. A. Rahim</b>, K. Khan, M. Li</p>
+          <p class="venue"><i>IEEE Access</i>, 8, 98958–98973</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 4.2</span><a class="doi" href="https://doi.org/10.1109/ACCESS.2020.2996997" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal">
+        <span class="yr">2020</span>
+        <div>
+          <h3><a href="https://doi.org/10.1002/dac.4503" target="_blank" rel="noopener">SCM: Secure and accountable TLS certificate management</a></h3>
+          <p class="authors">S. Khan, Z. Zhang, L. Zhu, <b>M. A. Rahim</b>, S. Ahmad, R. Chen</p>
+          <p class="venue"><i>International Journal of Communication Systems</i>, 33(15), e4503</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 1.8</span><a class="doi" href="https://doi.org/10.1002/dac.4503" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="journal" data-first="1">
+        <span class="yr">2019</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/TVT.2019.2954529" target="_blank" rel="noopener">Zero-to-stable driver identification: A non-intrusive and scalable driver identification scheme</a></h3>
+          <p class="authors"><b>M. A. Rahim</b> et al.</p>
+          <p class="venue"><i>IEEE Transactions on Vehicular Technology</i>, 69(1), 163–171</p>
+        </div>
+        <div class="meta"><span class="badge if">IF 6.1</span><a class="doi" href="https://doi.org/10.1109/TVT.2019.2954529" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+
+      <!-- Conference papers -->
+      <li class="pub" data-type="conference">
+        <span class="yr">2025</span>
+        <div>
+          <h3><a href="https://doi.org/10.1145/3696630.3731620" target="_blank" rel="noopener">Exploring advanced quantum ensemble for industrial control systems security</a></h3>
+          <p class="authors">D. Vasan, M. Shameem, M. Hammoudeh, <b>M. A. Rahim</b>, H. Naeem, A. F. Ahmed</p>
+          <p class="venue"><i>ACM Foundations of Software Engineering (FSE)</i>, pp. 1690–1698</p>
+        </div>
+        <div class="meta"><span class="badge">Conference</span><a class="doi" href="https://doi.org/10.1145/3696630.3731620" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="conference">
+        <span class="yr">2024</span>
+        <div>
+          <h3>Differential privacy-based avatar update in cooperative intelligent transportation system metaverse</h3>
+          <p class="authors">S. Khan, F. Luo, M. Khan, I. Ullah, F. Amin, S. Ullah, <b>M. A. Rahim</b></p>
+          <p class="venue"><i>10th International Conference on Computer and Communications (ICCC 2024)</i></p>
+        </div>
+        <div class="meta"><span class="badge">Conference</span></div>
+      </li>
+      <li class="pub" data-type="conference">
+        <span class="yr">2022</span>
+        <div>
+          <h3><a href="https://doi.org/10.1007/978-3-031-08333-4_13" target="_blank" rel="noopener">An efficient deep learning framework for face mask detection in complex scenes</a></h3>
+          <p class="authors">S. D. Khan, R. Ullah, <b>M. A. Rahim</b>, M. Rashid, Z. Ali, M. Ullah, H. Ullah</p>
+          <p class="venue"><i>IFIP Int'l Conference on Artificial Intelligence Applications and Innovations (AIAI)</i>, Springer, pp. 159–169</p>
+        </div>
+        <div class="meta"><span class="badge">Conference</span><a class="doi" href="https://doi.org/10.1007/978-3-031-08333-4_13" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="conference">
+        <span class="yr">2018</span>
+        <div>
+          <h3><a href="https://doi.org/10.1007/978-981-10-8890-2_10" target="_blank" rel="noopener">An efficient sparse coding-based data-mining scheme in smart grid</a></h3>
+          <p class="authors">D. Wang, J. He, <b>M. A. Rahim</b>, Z. Zhang, L. Zhu</p>
+          <p class="venue"><i>Mobile Ad-hoc and Sensor Networks (MSN 2017)</i>, Springer, pp. 133–145</p>
+        </div>
+        <div class="meta"><span class="badge">Conference</span><a class="doi" href="https://doi.org/10.1007/978-981-10-8890-2_10" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+      <li class="pub" data-type="conference" data-first="1">
+        <span class="yr">2015</span>
+        <div>
+          <h3><a href="https://doi.org/10.1109/HONET.2015.7395426" target="_blank" rel="noopener">Generalized SLA enforcement framework using feedback control system</a></h3>
+          <p class="authors"><b>M. A. Rahim</b> et al.</p>
+          <p class="venue"><i>12th Int'l Conference on High-capacity Optical Networks and Enabling/Emerging Technologies (HONET 2015)</i>, IEEE</p>
+        </div>
+        <div class="meta"><span class="badge">Conference</span><a class="doi" href="https://doi.org/10.1109/HONET.2015.7395426" target="_blank" rel="noopener">DOI <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>
+      </li>
+    </ol>
+    <p class="empty" id="pubEmpty">No publications match that search.</p>
+  </div>
+</section>
+
+<!-- =====================================================================
+     SUPERVISION
+     ===================================================================== -->
+<section id="supervision">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num mono">04 / Supervision</span>
+      <div>
+        <h2>Students &amp; <em>projects</em></h2>
+        <p>Graduate theses, final-year design projects and experiential innovation projects supervised at NUTECH.</p>
+      </div>
+    </div>
+
+    <div class="tabs reveal" role="tablist" aria-label="Supervision categories">
+      <button class="tab" role="tab" type="button" id="tab-ms" aria-controls="panel-ms" aria-selected="true">MS Theses<span class="count">6</span></button>
+      <button class="tab" role="tab" type="button" id="tab-fydp" aria-controls="panel-fydp" aria-selected="false" tabindex="-1">Final Year Design Projects<span class="count">5</span></button>
+      <button class="tab" role="tab" type="button" id="tab-icat" aria-controls="panel-icat" aria-selected="false" tabindex="-1">ICAT Projects<span class="count">4</span></button>
+    </div>
+
+    <!-- MS Theses -->
+    <div class="panel" id="panel-ms" role="tabpanel" aria-labelledby="tab-ms">
+      <div class="proj-grid">
+        <article class="card hover proj medal reveal">
+          <div class="proj-top">
+            <span class="pill ms">MS Thesis</span>
+            <span class="pill gold"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.5 8.5 3 9.3l4.9 4.5L6.6 21 12 17.6 17.4 21l-1.3-7.2L21 9.3l-6.5-.8L12 2z"/></svg>Gold Medalist</span>
+          </div>
+          <h3>Deep Learning to Optimize Renewable Energy Resources under Climate Variability</h3>
+          <div class="scholar"><span class="av">MI</span><div><b>Muhammad Ijaz Ali</b><span>MS Artificial Intelligence · 2024 cohort</span></div></div>
+        </article>
+        <article class="card hover proj medal reveal">
+          <div class="proj-top">
+            <span class="pill ms">MS Thesis</span>
+            <span class="pill gold"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2 9.5 8.5 3 9.3l4.9 4.5L6.6 21 12 17.6 17.4 21l-1.3-7.2L21 9.3l-6.5-.8L12 2z"/></svg>Gold Medalist</span>
+          </div>
+          <h3>Designing AI-assisted Course Plans for Skill Development using Prompt Engineering</h3>
+          <div class="scholar"><span class="av">AA</span><div><b>Aftab Ahmed</b><span>MS Computer Science · 2024 cohort</span></div></div>
+        </article>
+        <article class="card hover proj reveal">
+          <div class="proj-top"><span class="pill ms">MS Thesis</span></div>
+          <h3>Human-AI Teaming for Robust Fraud Alert Management</h3>
+          <div class="scholar"><span class="av">MM</span><div><b>Muneeba Mehmood</b><span>MS Software Engineering · 2024 cohort</span></div></div>
+        </article>
+        <article class="card hover proj reveal">
+          <div class="proj-top"><span class="pill ms">MS Thesis</span></div>
+          <h3>Enhancing 3D Medical Image Segmentation Using a Hybrid Deep Learning Approach</h3>
+          <div class="scholar"><span class="av">TB</span><div><b>Tahira Batool</b><span>MS Software Engineering · 2024 cohort</span></div></div>
+        </article>
+        <article class="card hover proj reveal">
+          <div class="proj-top"><span class="pill ms">MS Thesis</span></div>
+          <h3>A Novel Approach for Fraud Detection Using Graph Theory</h3>
+          <div class="scholar"><span class="av">UB</span><div><b>Umaira Bibi</b><span>MS Artificial Intelligence · 2024 cohort</span></div></div>
+        </article>
+        <article class="card hover proj reveal">
+          <div class="proj-top"><span class="pill ms">MS Thesis</span><span class="pill live">In progress</span></div>
+          <h3>A Robust Framework for Occlusion-Aware Person Re-Identification</h3>
+          <div class="scholar"><span class="av">MS</span><div><b>Muhammad Shakeel</b><span>MS Artificial Intelligence · 2025 cohort</span></div></div>
+        </article>
+      </div>
+      <div class="card phd-note reveal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg>
+        <span>Currently supervising <b>five Ph.D. scholars</b> in addition to the MS theses above.</span>
+      </div>
+    </div>
+
+    <!-- FYDP -->
+    <div class="panel" id="panel-fydp" role="tabpanel" aria-labelledby="tab-fydp" hidden>
+      <div class="proj-grid">
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill fy">FYDP</span><span class="pill ic">BS CS · 2022 cohort</span></div>
+          <h3>Mentimotive</h3>
+          <p class="sub">Mental-health and motivational AI companion</p>
+          <div class="team"><span class="member"><span class="av">AR</span>Attique Ur Rehman</span><span class="member"><span class="av">IQ</span>Israr Qayyum</span><span class="member"><span class="av">MA</span>Mehdi Ali</span><span class="member"><span class="av">IN</span>Imran Nadeem</span></div>
+        </article>
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill fy">FYDP</span><span class="pill ic">BS AI &amp; CS · 2022 cohort</span></div>
+          <h3>Query-Mancer</h3>
+          <p class="sub">The AI wizard for smart databases</p>
+          <div class="team"><span class="member"><span class="av">MR</span>Mohsin Bin Ramzan</span><span class="member"><span class="av">IR</span>Ibad Ur Rehman</span><span class="member"><span class="av">AN</span>Alina Nasir</span><span class="member"><span class="av">AA</span>Ammama Amjad</span></div>
+        </article>
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill fy">FYDP</span><span class="pill ic">BS CS · 2022 cohort</span></div>
+          <h3>Pulse Engine</h3>
+          <p class="sub">AI-powered omnichannel CRM system</p>
+          <div class="team"><span class="member"><span class="av">OJ</span>Osaid Jamil</span><span class="member"><span class="av">BH</span>Bilal Hashmi</span><span class="member"><span class="av">AE</span>Abdullah Bin Ejaz</span><span class="member"><span class="av">MM</span>Muzzamil Maqsood</span></div>
+        </article>
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill fy">FYDP</span><span class="pill ic">Co-supervisor</span><span class="pill ic">BS CS · 2019 cohort</span></div>
+          <h3>Vehicle Tracking &amp; Alerting Application</h3>
+          <p class="sub">Real-time vehicle tracking with alerting</p>
+          <div class="team"><span class="member"><span class="av">WM</span>Wardha Malik</span><span class="member"><span class="av">ED</span>Esha-e-Noor Durrani</span><span class="member"><span class="av">KA</span>Khawaja Muhammad Awais Arif</span><span class="member"><span class="av">OQ</span>Osama Qayyum</span></div>
+        </article>
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill fy">FYDP</span><span class="pill ic">BS CS · 2018 cohort</span></div>
+          <h3>Fuel Management System</h3>
+          <p class="sub">Digital fuel tracking and management</p>
+          <div class="team"><span class="member"><span class="av">AI</span>Ansar Iqbal</span><span class="member"><span class="av">AA</span>Ali Ahmed</span><span class="member"><span class="av">AR</span>Abdul Rafeh</span></div>
+        </article>
+      </div>
+    </div>
+
+    <!-- ICAT -->
+    <div class="panel" id="panel-icat" role="tabpanel" aria-labelledby="tab-icat" hidden>
+      <div class="proj-grid">
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill ic">ICAT</span><span class="pill ic">BS AI · 2022 cohort</span></div>
+          <h3>Project Management Dashboard</h3>
+          <div class="team"><span class="member"><span class="av">AN</span>Alina Nasir</span><span class="member"><span class="av">SM</span>Shanzay Maryam</span><span class="member"><span class="av">MA</span>Muhammad Aqdas</span><span class="member"><span class="av">MS</span>Mohid Shakir</span><span class="member"><span class="av">FA</span>Fahad Ali</span><span class="member"><span class="av">HK</span>Hasan Bin Khurram</span></div>
+        </article>
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill ic">ICAT</span><span class="pill ic">Conversational AI</span></div>
+          <h3>Voice GPT</h3>
+          <div class="team"><span class="member"><span class="av">IR</span>Ibad Ur Rehman</span><span class="member"><span class="av">HM</span>Haris Mushtaq</span></div>
+        </article>
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill ic">ICAT</span><span class="pill ic">BS CS · 2019 cohort</span></div>
+          <h3>In-House Smart Security System</h3>
+          <div class="team"><span class="member"><span class="av">WM</span>Wardha Malik</span><span class="member"><span class="av">ED</span>Esha-e-Noor Durrani</span><span class="member"><span class="av">KA</span>Khawaja Muhammad Awais Arif</span><span class="member"><span class="av">OQ</span>Osama Qayyum</span></div>
+        </article>
+        <article class="card hover proj">
+          <div class="proj-top"><span class="pill ic">ICAT</span><span class="pill ic">BS CS · 2019 cohort</span></div>
+          <h3>Object Carrying Robot</h3>
+          <div class="team"><span class="member"><span class="av">EN</span>Ethisham Nazir</span><span class="member"><span class="av">MA</span>Muneeb Ahmed</span><span class="member"><span class="av">HK</span>Sardar Hammad Khan</span></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     TEACHING
+     ===================================================================== -->
+<section id="teaching">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num mono">05 / Teaching</span>
+      <div>
+        <h2>Courses <em>taught</em></h2>
+        <p>Integrated lecture and lab teaching, from first data structures to graduate generative models.</p>
+      </div>
+    </div>
+    <div class="teach-grid">
+      <div class="card teach-col reveal">
+        <h3>Graduate</h3>
+        <p>MS &amp; Ph.D. programs, NUTECH</p>
+        <div class="course"><b><code>CS6001</code>Advanced Analysis of Algorithms</b><span>Fall 2026</span></div>
+        <div class="course"><b><code>CS5115</code>Deep Learning &amp; Generative Models</b><span>Fall 2025</span></div>
+        <div class="course"><b><code>CS6007</code>Theory of Automata II</b><span>Fall 2025</span></div>
+        <div class="course"><b><code>CS5605</code>Big Data Analytics</b><span>Spring 2025</span></div>
+      </div>
+      <div class="card teach-col reveal">
+        <h3>Undergraduate</h3>
+        <p>NUTECH &amp; KFUPM · theory with integrated labs</p>
+        <div class="course"><b><code>CS280/281</code>Artificial Intelligence &amp; Lab</b><span>Fall 2026</span></div>
+        <div class="course"><b><code>CS160/161</code>Database Systems &amp; Lab</b><span>NUTECH</span></div>
+        <div class="course"><b><code>COE292</code>Introduction to Artificial Intelligence</b><span>Spring 2024 · KFUPM</span></div>
+        <div class="course"><b><code>CS3007/3008</code>Data Structures &amp; Algorithms &amp; Lab</b><span>Fall 2020 · 2021 · 2022</span></div>
+        <div class="course"><b><code>CEN2018/2019</code>Data Structures &amp; Algorithms &amp; Lab</b><span>Fall 2021</span></div>
+        <div class="course"><b><code>CS4011/4012</code>Database Management Systems &amp; Lab</b><span>Spring 2021 · 2022 · 2023</span></div>
+        <div class="course"><b><code>CS3135</code>Visual Programming</b><span>Fall 2022</span></div>
+      </div>
+    </div>
+    <div class="card pedagogy reveal">
+      <span class="mono">Approach</span>
+      <span class="tag">Lecture + lab integration</span>
+      <span class="tag">Problem-based learning</span>
+      <span class="tag">Team full-stack projects</span>
+      <span class="tag">Automated grading rubrics</span>
+      <span class="tag">Continuous assessment</span>
+      <span class="tag">Python · SQL · C++</span>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     EXPERIENCE
+     ===================================================================== -->
+<section id="experience">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="num mono">06 / Experience</span>
+      <div><h2>Career &amp; <em>education</em></h2></div>
+    </div>
+    <div class="xp-grid">
+      <div class="reveal">
+        <ol class="timeline">
+          <li class="now">
+            <span class="when mono">Apr 2025 – Present</span>
+            <h3>Associate Professor</h3>
+            <p class="org">National University of Technology (NUTECH) <span class="flag">· Islamabad, Pakistan</span></p>
+            <p class="desc">Graduate and undergraduate teaching in AI, databases, algorithms, deep learning and big data. Contributes to NCEAC accreditation for BS Computer Science, leads curriculum evaluation and syllabus redesign, and serves on postgraduate admission panels.</p>
+          </li>
+          <li>
+            <span class="when mono">Oct 2023 – Sep 2024</span>
+            <h3>Postdoctoral Research Fellow</h3>
+            <p class="org">King Fahd University of Petroleum and Minerals (KFUPM) <span class="flag">· Dhahran, Saudi Arabia</span></p>
+            <p class="desc">Taught COE292 Introduction to AI with weekly programming labs and automated grading rubrics. Researched AI-based adaptive e-learning systems and evaluated student research at the 3rd IRC-ISS Symposium.</p>
+          </li>
+          <li>
+            <span class="when mono">Aug 2020 – Sep 2023</span>
+            <h3>Assistant Professor</h3>
+            <p class="org">National University of Technology (NUTECH) <span class="flag">· Islamabad, Pakistan</span></p>
+            <p class="desc">Led core courses in Data Structures, Database Systems and Visual Programming. Academic Advisor, Industry Liaison Officer and Secretary of the Industrial Advisory Board.</p>
+          </li>
+          <li>
+            <span class="when mono">2016 – 2020</span>
+            <h3>Ph.D. Researcher</h3>
+            <p class="org">Beijing Institute of Technology <span class="flag">· Beijing, China</span></p>
+            <p class="desc">Thesis on intelligent user identification with machine learning, leading to driver-identification papers in IEEE TVT and IEEE Sensors Journal.</p>
+          </li>
+        </ol>
+        <div class="industry">
+          <span class="mono">Earlier industry roles</span>
+          <div class="industry-row">
+            <div class="card"><b>Database Administrator</b><span>National Archives of Pakistan · 2016</span></div>
+            <div class="card"><b>Software Programmer</b><span>Virtual COMSATS · 2013</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="side-stack">
+        <div class="card edu reveal">
+          <h3 class="mono" style="color:var(--ink-3)">Education</h3>
+          <div class="edu-item">
+            <b>Ph.D., Computer Science &amp; Technology</b>
+            <span>Beijing Institute of Technology, China</span>
+            <small>2016–2020 · Intelligent User Identification based on Machine Learning</small>
+            <span class="award">Chinese Government Scholarship</span>
+          </div>
+          <div class="edu-item">
+            <b>MS, Computer Science</b>
+            <span>Pakistan Institute of Engineering &amp; Applied Sciences (PIEAS)</span>
+            <small>2013–2015 · A Formal Model for SLA Management in Cloud Systems</small>
+            <span class="award">HEC IT-Endowment Scholarship</span>
+          </div>
+          <div class="edu-item">
+            <b>BS, Computer Science</b>
+            <span>COMSATS Institute of Information Technology</span>
+            <small>2009–2013 · Capstone: 3D Face Modeler</small>
+            <span class="award">Merit Scholarship</span>
+          </div>
+        </div>
+        <div class="card service reveal">
+          <h3 class="mono" style="color:var(--ink-3)">Academic service</h3>
+          <ul>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Program accreditation</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Curriculum development</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Departmental &amp; university committees</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Industry liaison</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Postgraduate admissions</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Academic advising</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================================
+     CONTACT
+     ===================================================================== -->
+<section id="contact">
+  <div class="wrap">
+    <div class="card contact reveal">
+      <div class="contact-grid">
+        <div>
+          <span class="mono">07 / Contact</span>
+          <h2>Prospective students &amp; <em>collaborators</em></h2>
+          <p>Students interested in MS or Ph.D. research in applied machine learning, intelligent transportation or financial analytics are welcome to get in touch. Please include your CV and a short note on the problem you'd like to work on.</p>
+          <div class="cta-row">
+            <a class="btn" href="mailto:mussadiqabdulrahim@nutech.edu.pk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              Send an email
+            </a>
+            <button class="btn ghost" type="button" id="copyEmail" data-email="mussadiqabdulrahim@nutech.edu.pk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              Copy address
+            </button>
+          </div>
+        </div>
+        <ul class="contact-list">
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+            <div><small>Email</small><a href="mailto:mussadiqabdulrahim@nutech.edu.pk">mussadiqabdulrahim@nutech.edu.pk</a><br><a href="mailto:mussadiq.ar@gmail.com">mussadiq.ar@gmail.com</a></div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-6h6v6"/></svg>
+            <div><small>Department</small>Computer Science, National University of Technology (NUTECH)</div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.1-7-11.5A7 7 0 0 1 19 9.5C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+            <div><small>Location</small>Islamabad, Pakistan</div>
+          </li>
+          <li>
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1V21h-4v-5.5c0-1.3-.02-3-1.83-3-1.83 0-2.12 1.43-2.12 2.9V21H9z"/></svg>
+            <div><small>LinkedIn</small><a href="https://www.linkedin.com/in/mussadiq-abdul-r-a9281219" target="_blank" rel="noopener">linkedin.com/in/mussadiq-abdul-r-a9281219</a></div>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Mussadiq Abdul Rahim</span>
+    <span>Last updated December 2026 · <a href="#top">Back to top ↑</a></span>
+  </div>
+</footer>
+
+<button class="icon-btn to-top" id="toTop" type="button" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+  var doc = document.documentElement;
+  document.body.classList.remove('no-js');
+
+  /* Theme toggle */
+  var themeBtn = document.getElementById('themeToggle');
+  function currentTheme() {
+    var t = doc.getAttribute('data-theme');
+    if (t === 'auto') return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    return t;
+  }
+  themeBtn.addEventListener('click', function () {
+    var next = currentTheme() === 'dark' ? 'light' : 'dark';
+    doc.setAttribute('data-theme', next);
+    try { localStorage.setItem('theme', next); } catch (e) {}
+  });
+
+  /* Mobile menu */
+  var menuBtn = document.getElementById('menuBtn');
+  var links = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function () {
+    var open = links.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  links.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A') { links.classList.remove('open'); menuBtn.setAttribute('aria-expanded', 'false'); }
+  });
+
+  /* Scroll: nav border, progress bar, back-to-top */
+  var nav = document.getElementById('nav');
+  var progress = document.getElementById('progress');
+  var toTop = document.getElementById('toTop');
+  function onScroll() {
+    var y = window.scrollY || doc.scrollTop;
+    var h = doc.scrollHeight - window.innerHeight;
+    nav.classList.toggle('scrolled', y > 8);
+    progress.style.width = (h > 0 ? (y / h) * 100 : 0) + '%';
+    toTop.classList.toggle('show', y > 900);
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+  toTop.addEventListener('click', function () { window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  /* Active nav link */
+  var navAnchors = Array.prototype.slice.call(links.querySelectorAll('a'));
+  var sections = navAnchors.map(function (a) { return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window) {
+    var spy = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting) {
+          navAnchors.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id); });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function (s) { spy.observe(s); });
+
+    /* Reveal on scroll */
+    var rev = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); rev.unobserve(en.target); } });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.05 });
+    document.querySelectorAll('.reveal').forEach(function (el) { rev.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* Publications: filter + search */
+  var pubs = Array.prototype.slice.call(document.querySelectorAll('.pub'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var search = document.getElementById('pubSearch');
+  var empty = document.getElementById('pubEmpty');
+  var filter = 'all';
+  function matches(p, f) {
+    if (f === 'all') return true;
+    if (f === 'first') return p.dataset.first === '1';
+    return p.dataset.type === f;
+  }
+  ['all', 'journal', 'conference', 'first'].forEach(function (f) {
+    var el = document.querySelector('[data-count="' + f + '"]');
+    if (el) el.textContent = pubs.filter(function (p) { return matches(p, f); }).length;
+  });
+  function applyPubs() {
+    var q = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    pubs.forEach(function (p) {
+      var ok = matches(p, filter) && (!q || p.textContent.toLowerCase().indexOf(q) !== -1);
+      p.hidden = !ok;
+      if (ok) shown++;
+    });
+    empty.style.display = shown ? 'none' : 'block';
+  }
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      filter = c.dataset.filter;
+      chips.forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+      applyPubs();
+    });
+  });
+  search.addEventListener('input', applyPubs);
+
+  /* Supervision tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function selectTab(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      var panel = document.getElementById(t.getAttribute('aria-controls'));
+      panel.hidden = !on;
+      if (on) panel.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { selectTab(t); });
+    t.addEventListener('keydown', function (e) {
+      var d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (d) { var n = tabs[(i + d + tabs.length) % tabs.length]; selectTab(n); n.focus(); }
+    });
+  });
+
+  /* Copy email */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg; toast.classList.add('show');
+    clearTimeout(toastTimer); toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 1800);
+  }
+  document.getElementById('copyEmail').addEventListener('click', function () {
+    var email = this.dataset.email;
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(email).then(function () { showToast('Email address copied'); }, function () { showToast(email); });
+    } else { showToast(email); }
+  });
+
+  document.getElementById('year').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
